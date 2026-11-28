@@ -8,7 +8,7 @@ I design and ship **production LLM agents, MCP integrations, and data pipelines*
 
 ### 🚀 Production & Active Research
 
-* **NOVAGENTE — Partner & AI Engineer** *(Private client codebases)*
+* **NOVAGENTE — AI Engineer** *(Private client codebases)*
   * **WhatsApp Triage & Helpdesk Agent:** Automated customer request classification, routing, and ticket resolution via function calling and external REST APIs.
   * **Executive BI Copilot:** Natural-language-to-data assistant operating directly over WhatsApp for live business metrics.
 * **BuscaBoi — Founder & Lead Researcher** · [Research Repo](https://github.com/jacquesbelmont/buscaboi-biometric-research)
