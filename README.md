@@ -1,44 +1,44 @@
-# Jacques Belmont — AI & Backend Engineer
+# Jacques Belmont | AI & Backend Engineer
 
-I design and ship **production LLM agents, MCP integrations, and data pipelines** — moving past fragile prototypes into tested, deterministic, and observable software.
+**LLM systems · AI agents · Model Context Protocol (MCP) · Retrieval-Augmented Generation (RAG) · Backend engineering**
 
-📍 Porto Velho, Brazil (UTC-4) · 🌍 Open to **Remote Roles & AI Consulting** · 🌐 [jacquesbelmont.com](https://jacquesbelmont.com)
+Based in Brazil · Open to remote engineering roles and AI consulting · [Personal website](https://jacquesbelmont.github.io/) · [GitHub](https://github.com/jacquesbelmont)
 
----
+I focus on connecting language models to business data and external APIs through testable, maintainable software. My portfolio emphasizes explicit architectural trade-offs, reproducible evaluation, secure integrations and reliable execution.
 
-### 🚀 Production & Active Research
+## Featured projects
 
-* **NOVAGENTE — AI Engineer** *(Private client codebases)*
-  * **WhatsApp Triage & Helpdesk Agent:** Automated customer request classification, routing, and ticket resolution via function calling and external REST APIs.
-  * **Executive BI Copilot:** Natural-language-to-data assistant operating directly over WhatsApp for live business metrics.
-* **BuscaBoi — Founder & Lead Researcher** · [Research Repo](https://github.com/jacquesbelmont/buscaboi-biometric-research)
-  * Developing an offline-first mobile biometric system (`MobileNetV3` + metric learning embeddings) for bovine muzzle identification to support EU Deforestation Regulation (EUDR) traceability.
+| Project | Engineering focus | Evidence and status |
+|---|---|---|
+| [Resilient AI Support Agent](https://github.com/jacquesbelmont/artefact-desafio) | Python, function calling, Groq/Gemini failover, SQLite | 69 offline tests at the documented checkpoint; five recorded live scenarios |
+| [MCP Sheets Agent](https://github.com/jacquesbelmont/mcp-server-nodejs) | Node.js, MCP, Google Sheets API, keyless authentication | Eight documented tests; live read-only integration; mock writes |
+| [Hierarchical Legal RAG](https://github.com/jacquesbelmont/hierarchical-legal-rag) | FastAPI, Weaviate, Ollama, hierarchical chunking, BM25 | Framework-independent retrieval architecture; evaluation proxies |
+| [LUNAX Fire Calendar](https://github.com/jacquesbelmont/lunax-fire-calendar) | Python, geospatial data, satellite hotspot harmonization | Team NASA Space Apps Challenge project; [live application](https://jacquesbelmont.github.io/lunax-fire-calendar/) |
+| [AgroAssist](https://github.com/jacquesbelmont/agroassist) | Next.js, Vercel AI SDK, INPE DETER-AMZ | Environmental data assistant prototype |
+| [BuscaBoi Research](https://github.com/jacquesbelmont/buscaboi-biometric-research) | MobileNetV3, metric learning, mobile computer vision | Research proposal; experimental results not yet validated |
 
----
+## Additional engineering work
 
-### 🛠️ Featured Engineering Projects
+- [DocuChat Pro](https://github.com/jacquesbelmont/docuchat-pro) — Azure OpenAI document RAG prototype.
+- [Playwright QA Automation](https://github.com/jacquesbelmont/multi-agent-playwright) — TypeScript UI/API testing and AI-assisted test design.
+- [Azure AI Translator](https://github.com/jacquesbelmont/azureai-custom-translator) — Translation API and batch processing challenge.
+- [Smart Major](https://github.com/jacquesbelmont/smart-major) — Python/Streamlit administrative application prototype.
 
-* **[lunax-fire-calendar](https://github.com/jacquesbelmont/lunax-fire-calendar)** — *NASA Space Apps Challenge 2026 (Team LUNAX)* · **[Live App ↗](https://github.io)**
-  * Geospatial web application and Python data pipeline harmonizing 26 years (2000–2026) of NASA FIRMS MODIS & VIIRS active fire hotspots across Rondônia's 52 municipalities, featuring statistical hindcast validation and cell-level fire risk modeling.
-* **[mcp-sheets-agent](https://github.com/jacquesbelmont/mcp-sheets-agent)** — *Model Context Protocol (MCP) Server*
-  * Custom Node.js MCP server integrating AI agent workflows with Google Sheets API v4 using keyless Google Cloud ADC service-account impersonation, strict `Zod` schema validation, read-only defaults, and approval-gated write previews.
-* **[artefact-desafio](https://github.com/jacquesbelmont/artefact-desafio)** — *Fault-Tolerant Customer Support Agent*
-  * Python tool-calling agent featuring automatic provider failover (`Groq` → `Google Gemini`), mid-turn provider pinning to preserve `thought_signature` integrity, SQLite state persistence, deterministic factual evaluation, and **69 offline pytest checks**.
-* **[hierarchical-legal-rag](https://github.com)** — *First-Principles Legal RAG*
-  * Framework-free RAG pipeline built with Clean/Hexagonal Architecture (`Ports & Adapters`), regex-based legal hierarchy chunking (`Title > Chapter > Article`), hybrid search (`70% Dense + 30% BM25`), and faithfulness evaluation (`FastAPI`, `Weaviate`, `Ollama`).
+## Technical focus
 
----
+| Area | Technologies and methods |
+|---|---|
+| AI engineering | LLM orchestration, function calling, MCP, RAG, prompt design, evaluation |
+| Backend | Python, FastAPI, Node.js, TypeScript, REST APIs |
+| Data | SQL, SQLite, PostgreSQL, Weaviate, document and geospatial pipelines |
+| Quality and infrastructure | pytest, Playwright, Docker, Linux, GitHub Actions, schema validation |
 
-### 🧰 Core Stack
+## Professional background
 
-* **AI, Agents & Protocols:** Model Context Protocol (MCP), LangGraph, Tool/Function Calling, Custom RAG, Hybrid Search (BM25 + Dense), MobileNetV3 / Metric Learning, Ollama
-* **Backend & Data Engineering:** Python, FastAPI, Node.js, TypeScript, PostgreSQL / PostGIS, Weaviate, SQLite, Geospatial Pipelines
-* **Infrastructure & Quality:** Docker, Linux, GitHub Actions, Automated Testing (`pytest`, Node Test Runner), Zod, Clean Architecture
+My background includes Linux infrastructure and full-stack engineering, AI automation work at NOVAGENTE, and community leadership as founder and former organizer of GDG João Pessoa. My academic interests include deep learning, data engineering and mobile biometric research. Private client implementations are not included in this public portfolio.
 
----
+## How to review my work
 
-### 💡 Track Record & Education
+Each featured repository documents its scope, implementation choices, setup and known limitations. Historical test counts refer to recorded checkpoints, not guarantees of current CI status or production readiness. Team projects, assessment prototypes and research proposals are identified explicitly.
 
-* **15+ Years in Tech:** Background in Linux infrastructure and full-stack engineering before specializing in AI systems — bringing DevOps rigor, automated testing, and explicit architectural trade-offs to every AI project.
-* **Community Leadership:** Founder and 10-year Lead Organizer of **GDG João Pessoa** (500+ developers, 50+ technical events).
-* **Academic Focus:** Extension in *Deep Learning in Practice* at **CIn-UFPE** (2026) and Postgraduate studies in *Data Engineering & AI*.
+For professional inquiries, see my [website](https://jacquesbelmont.github.io/) or GitHub profile.
